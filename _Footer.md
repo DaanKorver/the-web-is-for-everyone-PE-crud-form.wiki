@@ -1,1 +1,1 @@
-© Made by Daan Korver
+© Made by [Daan Korver](https://github.com/DaanKorver)
